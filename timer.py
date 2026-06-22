@@ -115,6 +115,7 @@ def menu():
 
 
 def main():
+    print("\n  Velkommen til Focus Timer! 🎯")
     data = load_data()
 
     while True:
